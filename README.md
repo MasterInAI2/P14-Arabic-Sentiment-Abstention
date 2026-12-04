@@ -189,7 +189,7 @@ The following saved annotation files are required for reproducing the annotation
 
 These annotations are preserved experimental inputs and are not automatically regenerated.
 
-## 11.Reproducibility Verification
+## 11. Reproducibility Verification
 
 The project was tested on December 4, 2026, in a fresh Google Colab environment using Python 3.13.18 and a ZIP snapshot downloaded directly from the GitHub repository, without mounting Google Drive.
 
@@ -211,7 +211,6 @@ Original model settings and environment information are documented in:
 ```
 
 The notebooks have been adapted to use project-relative paths.
-
 These findings support the computational reproducibility of the project under the tested environment and supplied inputs. Manual annotations were reused rather than independently recreated.
 
 ## 12. Limitations
