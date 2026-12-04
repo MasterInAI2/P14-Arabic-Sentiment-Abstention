@@ -1,0 +1,3 @@
+﻿Model,Threshold,Accepted,Accepted Errors,Coverage,Selective Risk,Coverage Distance
+Word-Level TF-IDF,0.6186775065190778,800.0,37.0,0.8,0.04625,0.0
+Character-Level TF-IDF,0.6758445937924511,800.0,26.0,0.8,0.0325,0.0

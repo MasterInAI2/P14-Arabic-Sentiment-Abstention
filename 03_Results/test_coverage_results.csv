@@ -1,0 +1,3 @@
+﻿Model,Threshold,Total,Accepted,Abstained,Coverage,Abstention Rate,Target Coverage,Coverage Difference (pp)
+Word TF-IDF,0.6186775065190778,1000,824,176,0.824,0.176,0.8,2.399999999999991
+Character TF-IDF,0.6758445937924511,1000,804,196,0.804,0.196,0.8,0.40000000000000036

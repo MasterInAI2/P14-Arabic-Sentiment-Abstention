@@ -1,0 +1,127 @@
+{
+    "project": "P14 - Confidence-Based Abstention in Arabic Hotel Review Sentiment Classification",
+    "evaluation_dataset": "test.csv",
+    "evaluation_split": "test",
+    "test_size": 1000,
+    "class_distribution": {
+        "negative": 500,
+        "positive": 500
+    },
+    "label_mapping": {
+        "0": "Negative",
+        "1": "Positive"
+    },
+    "models": [
+        "Word TF-IDF + Logistic Regression",
+        "Character TF-IDF + Logistic Regression"
+    ],
+    "confidence_definition": "Maximum predicted class probability",
+    "abstention": {
+        "threshold_selection_dataset": "validation",
+        "target_coverage": 0.8,
+        "acceptance_rule": "confidence >= threshold",
+        "thresholds_frozen": true,
+        "test_set_used_for_threshold_selection": false,
+        "thresholds": {
+            "word": 0.6186775065190778,
+            "character": 0.6758445937924511
+        },
+        "achieved_test_coverage": {
+            "word": 0.824,
+            "character": 0.804
+        },
+        "high_confidence_error_threshold": 0.9
+    },
+    "baseline_metrics": [
+        "Accuracy",
+        "Macro Precision",
+        "Macro Recall",
+        "Macro F1",
+        "Baseline Risk",
+        "Mean Confidence"
+    ],
+    "selective_metrics": [
+        "Coverage",
+        "Abstention Rate",
+        "Selective Risk",
+        "Selective Accuracy",
+        "Selective Macro F1"
+    ],
+    "risk_coverage": {
+        "sorting": "Descending confidence",
+        "confidence_ties": "Grouped",
+        "aurc_method": "Coverage-weighted right-endpoint sum"
+    },
+    "calibration": {
+        "ece_type": "Top-label calibration",
+        "number_of_bins": 10,
+        "binning_method": "Equal-width bins",
+        "confidence_range": [
+            0.0,
+            1.0
+        ],
+        "empty_bins": "Excluded",
+        "brier_positive_label": 1,
+        "metrics": [
+            "ECE",
+            "Brier Score",
+            "Log Loss"
+        ],
+        "probability_recalibration": false
+    },
+    "bootstrap": {
+        "method": "paired nonparametric bootstrap",
+        "n_bootstrap": 1000,
+        "sample_size": 1000,
+        "random_seed": 42,
+        "confidence_level": 0.95,
+        "interval_method": "percentile",
+        "sampling_with_replacement": true,
+        "stratified": false,
+        "paired_sampling": true,
+        "thresholds_frozen": true,
+        "model_retraining": false,
+        "difference_direction": "character_minus_word",
+        "metrics": [
+            "Accuracy",
+            "Macro F1",
+            "Coverage",
+            "Selective Risk",
+            "Selective Accuracy",
+            "AURC"
+        ]
+    },
+    "statistical_interpretation": {
+        "confidence_level": 0.95,
+        "multiple_comparison_correction": false,
+        "evaluated_paired_metrics": 6,
+        "intervals_including_zero": 6,
+        "intervals_excluding_zero": 0
+    },
+    "software_versions": {
+        "python": "3.13.18",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3",
+        "joblib": "1.6.0",
+        "matplotlib": "3.10.0"
+    },
+    "export_settings": {
+        "table_format": "CSV",
+        "table_encoding": "utf-8-sig",
+        "figure_format": "PNG",
+        "figure_dpi": 300,
+        "saved_evaluation_tables": 20,
+        "saved_evaluation_figures": 5
+    },
+    "methodological_limitations": [
+        "Bootstrap intervals are conditional on fixed trained models and frozen thresholds.",
+        "Bootstrap resampling is non-stratified and assumes independent reviews.",
+        "Within-hotel dependence was not evaluated.",
+        "Selective metrics are compared at different achieved test coverage levels.",
+        "ECE depends on the selected binning scheme.",
+        "Confidence intervals containing zero do not establish model equivalence.",
+        "No multiple comparison correction was applied."
+    ]
+}

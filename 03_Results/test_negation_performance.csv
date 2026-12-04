@@ -1,0 +1,7 @@
+﻿,Word: Negation,Word: No Negation,Char: Negation,Char: No Negation
+Number of Reviews,629.0,371.0,629.0,371.0
+Accuracy Before Abstention (%),91.57,93.8,93.64,93.8
+Coverage (%),81.24,84.37,77.58,85.18
+Selective Risk (%),2.35,2.24,2.05,2.85
+Abstention Rate (%),18.76,15.63,22.42,14.82
+Mean Confidence (%),75.56,80.15,79.64,83.97

@@ -1,0 +1,41 @@
+﻿no,clean_review,sentiment,Sentiment_Label,Linguistic_Phenomenon,Explanation
+103461,“لا انصح به وبشده”. لا شي. مكان غير نظيف والسرير غير نظيف ولا انصح به,0,Negative,Negation,The marker لا negates the recommendation.
+311217,“تجربة لن اكررها”. فقط الكابتشينو في اللوبي. الازعاج الروائح المناشف غير نظيفة الغلاية الكهربائيه لاتعمل الثلاجة خالية تماما حتى من الماء,0,Negative,Negation,The marker لن negates a future visit.
+4001,“اقامة ليست مريحة”. لا توحد خدمات. النظافة ليست بالمستوى المطلوب,0,Negative,Negation,The marker ليست negates comfort and satisfaction.
+69655,“شكرا بريرا”. كل شيء في بريرا اعجابني 😘. لا شيء,1,Positive,Negation,The expression لا شيء indicates the absence of complaints in context.
+25472,“مقبول”. الموقع. ضعف مستوى الخدمة الواي فاي ليس مجاناً عدم نظافة المناشف,0,Negative,Negation,The markers ليس and عدم express negative observations.
+95591,جيد. . مادري وش مشكلتهم مع التشيك اوت يبثرون الواحد بثر,1,Positive,Dialectal Expressions,Colloquial expressions such as مادري and وش.
+288553,جيد. التكييف مره كويس . الخدمه والنظافة . الاسعار . و المكان لقربه من وسط المدينه.,1,Positive,Dialectal Expressions,The colloquial expression مره كويس expresses strong approval.
+293814,“فندق ثلاث نجوم واجد عليه”. . لا يتطابق مع الوصف والاستقبال سي التعامل مع العميل,0,Negative,Dialectal Expressions,The Gulf expression واجد عليه indicates dissatisfaction.
+310802,ضعيف جداً. . الغرفه بها رائحة هنود فضيعه و غير الريحة الي فالموقع شي و الدفع عناك شي ثاني يعني مب حلوة هالحركة,0,Negative,Dialectal Expressions,The dialectal expression مب حلوة expresses disapproval.
+135957,رائع. قرب الفندق من المول. النت تعبان شوي,1,Positive,Dialectal Expressions,The colloquial expression تعبان شوي describes weak internet service.
+162154,“غير مرضي والقيمه عاليه”. . عدم الالتزام بموعد الحجز . عدم النظافه . روائح كريهه. عدم تطابق الحجز حيث انني كجزت بدون تدخين واعطوني جناح مدخنيين,0,Negative,Spelling Errors,The word كجزت appears to be a misspelling of حجزت.
+296989,“سيئ”. . موظوع الحز وترتيب الغرف,0,Negative,Spelling Errors,The word موظوع appears to be a misspelling of موضوع.
+293452,“ممتاز”. النضافة ممتازة والتعامل رائع.,1,Positive,Spelling Errors,The word النضافة is written instead of النظافة.
+286177,“لابأس به”. موظفين الاسقبال ممتازين. النظافة سيئة جدا,1,Positive,Spelling Errors,The word الاسقبال is missing a letter from الاستقبال.
+375093,ضعيف جداً. لا يوجد. خدمات سئيه بالاضافة للنظافة سئيه بللاضافة الى النت سئ والمواقف السيارات بفلوس,0,Negative,Spelling Errors,The word سئيه is a nonstandard spelling of سيئة.
+282709,“تاكد قبل الحجز من صحة المعلومات”. . السعر مبالغ فيه بعيد عن الاسواق الخدمات الاضافية اسعار مبالغ فيهالاتوجد مطاعم عربية واسيوية قريبة,0,Negative,Word Concatenation,The expression فيهالاتوجد contains merged words.
+217677,“لايستحق خمس نجوم”. الموقع فقط. النظافه سئيه والاهتمام سئيالاطلاله تعبانه جدا,0,Negative,Word Concatenation,The negation marker in لايستحق is attached to the verb.
+2756,ضعيف. . النظافه جدا سيئه بالغرف ولا يوجد مكملات للغرفه مثل السليبرز او حتى مناديل او حتى بطانيات والغلايه لاتعمل,0,Negative,Word Concatenation,The expression لاتعمل lacks a space between the negation marker and verb.
+3981,“يوجد طلعه بين الحرم والفندق قويه”. لايوجد شي. لايوجد مواقفالاستقبال سيء,0,Negative,Word Concatenation,The words in مواقفالاستقبال are joined without a space.
+365999,“شكرًا على حسن الضيافة”. النظافه والموقع والاستقبال ممتاز. لايوجد,1,Positive,Word Concatenation,The expression لايوجد combines two words without a space.
+327606,“الفندق سيء ويحتاج له المزيد من الجهد”. الفندق جديدالغرف واسعة نوعا ما. الفندق ينقصه الكثيييير من الخدماتبعيد عن الخدمات ووسط بريدةافتتح الفندق قبل أن يفتتح,0,Negative,Character Repetition and Emphasis,Repeated letters in الكثيييير emphasize the extent of missing services.
+22626,مخيب للأمل. . الواي فاي ضعييييف,0,Negative,Character Repetition and Emphasis,Repeated letters in ضعييييف intensify dissatisfaction.
+162289,“فندق جمييييل جدا ويستحق الاقامة فيه”. فندق اكثر من رائع.,1,Positive,Character Repetition and Emphasis,Repeated letters in جمييييل emphasize positive sentiment.
+182491,“تقييمى فندق 3 نجوم”. افطار فقير جدا جدا جدا. سوء الخدمه بالنسبه لفندق 5 نجوم,0,Negative,Character Repetition and Emphasis,Repeated use of جدا intensifies the negative evaluation.
+287588,مخيب للأمل. . مساحة الغرفة صغيرة للغااااااية,0,Negative,Character Repetition and Emphasis,Repeated letters emphasize dissatisfaction with room size.
+84749,جيد. الموقع جيد والنظافة ممتازة. التاخير والبطء الشديد في تسجيل الدخول والخروج,1,Positive,Mixed Sentiment,Positive comments about location and cleanliness coexist with complaints about delays.
+347782,“يحتاج للقليل من التطور”. السرير مريح . النت ممتاز ومجانا. توافر التاكسي. قريب من المترو والمطاعم على الشيخ زايد. لا يوجد شطاف في الحمام ..سماع أصوات الغرف المجاورة .الموقع يأخذ وقت على ما توصله تضطر تدخل الحي الخلفي لتصل للفندق أو تدخل في زحمة الشيخ زايد وتظطر أن تأخذ يوتيرن من أقرب مخرج (بعيد شوي )..,1,Positive,Mixed Sentiment,Positive comments about facilities coexist with complaints about noise and accessibility.
+141359,“الفندق ممتاز جدا لكن يعيبه الواي فأي بفلوس”. موقع الفندق و خدماته جدا جميله أفكر بزيارته مرة اخرى. الواي فأي بفلوس,1,Positive,Mixed Sentiment,Positive hotel evaluation is combined with dissatisfaction about paid internet.
+57612,استثنائي. جميل ومريح بس خدمة الواي فاي سيئه. الواي فاي,1,Positive,Mixed Sentiment,Positive comments about comfort are combined with complaints about Wi-Fi.
+130648,رائع. الفندق جيد وقريب من الحرم ولكن مشكلته في الطلوع حيث يقع على مرتفع ولكن خدماته جيدة وأكله ممتاز واستقباله ممتاز. ضيق الغرف نوعا ما,1,Positive,Mixed Sentiment,Positive comments about services coexist with complaints about accessibility and room size.
+357106,“بصراحة راحة البال”. ممتاز.,0,Negative,Potential Label-Text Inconsistency,The review expresses satisfaction despite its negative reference label.
+303420,“والله فندق ممتاز ورخيص مقارنه بدبي”. كل شي.,0,Negative,Potential Label-Text Inconsistency,The review praises hotel quality and price despite its negative reference label.
+364061,“رائع وجميل”. كل شي. لا يوجد,0,Negative,Potential Label-Text Inconsistency,The review contains positive expressions despite its negative reference label.
+167991,“مريح ونظيف وهادئ”. غرقة مريحة ونظيفة.,0,Negative,Potential Label-Text Inconsistency,The review describes comfort and cleanliness despite its negative reference label.
+328646,“أيام بالرياض”. الجو العام بالفندق وبوفية الغداء مرة رائع خاصة الحلو..,0,Negative,Potential Label-Text Inconsistency,The review praises the atmosphere and food despite its negative reference label.
+85075,“اخر مره”. لاشي. مزعج,0,Negative,Implicit Sentiment,The expression اخر مره implies unwillingness to return.
+287693,ضعيف. النت المجانى. انتظار السيارة لاكثر من نصف ساعة لصلاة المغرب ولم تحضر,0,Negative,Implicit Sentiment,The long waiting time indirectly expresses dissatisfaction.
+7903,“المكيف والسرير”. . اتجاه تبريد المكيف كان بعيد عن مكان السرير اضطررت لتحريك السرير الثقيل حتى اتمكن من النوم,0,Negative,Implicit Sentiment,Having to move a heavy bed to sleep implies discomfort.
+47422,استثنائي. الاستقبال متعاون و بشوشين النظافه ممتازه الموقع قريب من الخدمات و سأكرر الزيارة بالتأكيد و انصح به. -,1,Positive,Implicit Sentiment,The intention to revisit the hotel reinforces satisfaction.
+308358,“موقع الفندق جميل”. يستحق الزيارة.,1,Positive,Implicit Sentiment,Recommending a future visit implies a positive evaluation.

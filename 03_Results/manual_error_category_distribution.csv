@@ -1,0 +1,7 @@
+﻿Error Category,Count,Percentage (%)
+Mixed Sentiment,23,57.5
+Word Concatenation,4,10.0
+Implicit Sentiment,4,10.0
+Negation,4,10.0
+Potential Label-Text Inconsistency,4,10.0
+Dialectal Expressions,1,2.5

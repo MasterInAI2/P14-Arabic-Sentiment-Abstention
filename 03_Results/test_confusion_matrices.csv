@@ -1,0 +1,3 @@
+﻿Model,TN,FP,FN,TP,Correct Predictions,Incorrect Predictions,Total
+Word TF-IDF,464,36,40,460,924,76,1000
+Character TF-IDF,471,29,34,466,937,63,1000

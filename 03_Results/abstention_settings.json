@@ -1,0 +1,20 @@
+{
+    "selection_dataset": "validation",
+    "target_coverage": 0.8,
+    "selection_method": "closest achievable coverage",
+    "tie_breaking": "prefer higher coverage",
+    "confidence_definition": "maximum predicted class probability",
+    "acceptance_rule": "confidence >= threshold",
+    "aurc_method": "coverage-weighted right-endpoint sum with grouped confidence ties",
+    "high_confidence_error_threshold": 0.9,
+    "thresholds": {
+        "word": 0.6186775065190778,
+        "character": 0.6758445937924511
+    },
+    "achieved_validation_coverage": {
+        "word": 0.8,
+        "character": 0.8
+    },
+    "thresholds_frozen": true,
+    "test_set_used_for_selection": false
+}

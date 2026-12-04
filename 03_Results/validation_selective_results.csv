@@ -1,0 +1,3 @@
+﻿Model,Threshold,Total,Accepted,Abstained,Accepted Correct,Accepted Errors,Rejected Errors,Rejected Correct,Coverage,Abstention Rate,Selective Risk,Selective Accuracy,Selective Macro F1
+Word-Level TF-IDF,0.6186775065190778,1000,800,200,763,37,60,140,0.8,0.2,0.04625,0.95375,0.9537238973858693
+Character-Level TF-IDF,0.6758445937924511,1000,800,200,774,26,56,144,0.8,0.2,0.0325,0.9675,0.967479674796748

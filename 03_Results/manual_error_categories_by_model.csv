@@ -1,0 +1,7 @@
+﻿Error Category,Word Model,Character Model
+Mixed Sentiment,15,14
+Word Concatenation,2,2
+Implicit Sentiment,4,2
+Negation,2,3
+Potential Label-Text Inconsistency,3,4
+Dialectal Expressions,1,1
