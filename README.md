@@ -152,6 +152,7 @@ Run the notebooks in the following order:
 | P14_03_Abstention.ipynb | Confidence analysis and threshold selection |
 | P14_04_Evaluation.ipynb | Test evaluation, calibration, and bootstrap analysis |
 | P14_05_Error_Analysis.ipynb | Negation analysis and manual error analysis |
+| P14_06_Computational_Cost.ipynb | Computational cost and efficiency evaluation |
 
 ## 10. Installation and Execution
 
@@ -212,6 +213,7 @@ Original model settings and environment information are documented in:
 
 The notebooks have been adapted to use project-relative paths.
 These findings support the computational reproducibility of the project under the tested environment and supplied inputs. Manual annotations were reused rather than independently recreated.
+The original reproducibility verification covered the first five notebooks and 58 result files. The sixth notebook, P14_06_Computational_Cost.ipynb, was added subsequently and successfully tested separately in Google Colab. Its computational results and limitations are documented in Section 14.
 
 ## 12. Limitations
 
@@ -242,6 +244,8 @@ External datasets, software libraries, and research publications are acknowledge
 A supplementary computational evaluation was conducted to compare the efficiency of Word-level and Character-level TF-IDF representations combined with Logistic Regression.
 
 Both models were evaluated using the original training and test splits, with five repetitions per model.
+
+Timing results reported with ± represent the mean and sample standard deviation across five repetitions. Other computational measurements are reported as means, except for serialized artifact sizes.
 
 ### Computational Results
 
