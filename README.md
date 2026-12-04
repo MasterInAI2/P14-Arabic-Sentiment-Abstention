@@ -223,7 +223,21 @@ These findings support the computational reproducibility of the project under th
 - Independent double annotation was not performed.
 - Model comparisons at different achieved coverages require careful interpretation.
 
-## 13. References
+## 13. AI Assistance and Code Attribution
+
+Generative AI tools were used as supporting resources throughout the project to assist the team with conceptual understanding, experimental planning, code development, debugging, documentation, and presentation preparation.
+
+The project team actively participated in all stages of the project, including data preparation, experimental design, implementation, model training, evaluation, error analysis, interpretation of results, and validation of the experimental findings. Generative AI served as a supplementary resource to support learning, problem-solving, and technical development rather than replacing the team's active involvement and scientific judgment.
+
+All experiments were executed on the actual dataset, and the resulting predictions, evaluation metrics, and experimental outputs were systematically saved. Computational reproducibility was successfully verified in a fresh Google Colab environment, supporting the transparency and credibility of the experimental findings.
+
+AI-assisted linguistic annotations were reviewed by the project team.
+
+The project team takes full responsibility for the methodology, implementation, experimental results, scientific interpretations, and final submitted materials.
+
+External datasets, software libraries, and research publications are acknowledged through appropriate references.
+
+## 14. References
 
 1. Elnagar, A., Khalifa, Y. S., & Einea, A. (2018). Hotel Arabic-reviews dataset construction for sentiment analysis applications.
    https://doi.org/10.1007/978-3-319-67056-0_3
@@ -243,6 +257,6 @@ These findings support the computational reproducibility of the project under th
 6. Scikit-learn Documentation.
    https://scikit-learn.org/stable/
 
-## 14. Acknowledgments
+## 15. Acknowledgments
 
 This project was developed as part of the AI-6302 Natural Language Processing course at Al-Baha University.
