@@ -237,7 +237,40 @@ The project team takes full responsibility for the methodology, implementation, 
 
 External datasets, software libraries, and research publications are acknowledged through appropriate references.
 
-## 14. References
+## 14. Computational Cost and Efficiency
+
+A supplementary computational evaluation was conducted to compare the efficiency of Word-level and Character-level TF-IDF representations combined with Logistic Regression.
+
+Both models were evaluated using the original training and test splits, with five repetitions per model.
+
+### Computational Results
+
+| Metric | Word TF-IDF | Character TF-IDF |
+|---|---:|---:|
+| Total training time (s) | 1.065 ± 0.346 | 3.859 ± 1.511 |
+| Batch inference time (s) | 0.141 ± 0.047 | 0.394 ± 0.019 |
+| Average latency (ms/review) | 0.141 | 0.394 |
+| Throughput (reviews/s) | 7,554.51 | 2,540.75 |
+| Sampled peak process memory (MiB) | 312.00 | 347.45 |
+| Serialized artifact size (MiB) | 3.948 | 3.266 |
+
+Word TF-IDF demonstrated lower training and inference times, while Character TF-IDF produced smaller serialized artifacts and achieved higher baseline test accuracy.
+
+The computational evaluation notebook was successfully rerun in Google Colab. Classification accuracy, vocabulary sizes, and serialized artifact sizes matched the original experiment.
+
+Execution times and memory measurements are environment-dependent. Inference measurements exclude the abstention decision, and memory measurements represent sampled process-level RSS rather than isolated model-specific memory consumption.
+
+### Computational Evaluation Files
+
+- [Computational Cost Notebook](02_Notebooks/P14_06_Computational_Cost.ipynb)
+- [Individual Benchmark Runs](03_Results/computational_cost_runs.csv)
+- [Benchmark Summary](03_Results/computational_cost_summary.csv)
+- [Benchmark Settings](03_Results/computational_cost_settings.json)
+- [Serialized Artifact Sizes](03_Results/computational_cost_artifact_sizes.csv)
+
+The original benchmark results are preserved in the repository. Subsequent executions save their outputs in separate timestamped directories to prevent overwriting the original results.
+
+## 15. References
 
 1. Elnagar, A., Khalifa, Y. S., & Einea, A. (2018). Hotel Arabic-reviews dataset construction for sentiment analysis applications.
    https://doi.org/10.1007/978-3-319-67056-0_3
@@ -257,6 +290,6 @@ External datasets, software libraries, and research publications are acknowledge
 6. Scikit-learn Documentation.
    https://scikit-learn.org/stable/
 
-## 15. Acknowledgments
+## 16. Acknowledgments
 
 This project was developed as part of the AI-6302 Natural Language Processing course at Al-Baha University.
