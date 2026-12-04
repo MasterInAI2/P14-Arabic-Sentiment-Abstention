@@ -1,0 +1,29 @@
+{
+    "number_of_runs_per_model": 5,
+    "training_samples": 5000,
+    "test_samples": 1000,
+    "random_state": 42,
+    "environment": {
+        "platform": "Linux",
+        "architecture": "x86_64",
+        "logical_cpu_cores": 2,
+        "total_ram_gib": 12.67,
+        "python": "3.13.18",
+        "scikit_learn": "1.6.1",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "psutil": "5.9.5"
+    },
+    "timing_method": "time.perf_counter",
+    "memory_method": "Process RSS sampling",
+    "memory_sampling_interval_sec": 0.01,
+    "execution_order": "Word then Character in each repetition",
+    "warmup_runs": 0,
+    "excluded_runs": 0,
+    "training_scope": "TF-IDF fit_transform and classifier fit",
+    "inference_scope": "TF-IDF transform and predict_proba",
+    "abstention_decision_included": false,
+    "latency_type": "Batch-average latency per review",
+    "memory_isolation": false,
+    "summary_statistics": "Mean and sample standard deviation"
+}

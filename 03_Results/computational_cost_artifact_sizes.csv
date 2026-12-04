@@ -1,0 +1,3 @@
+model,vectorizer_size_bytes,classifier_size_bytes,total_size_bytes,total_size_mib
+Word TF-IDF,3341184,798975,4140159,3.9483633041381836
+Character TF-IDF,2533591,891471,3425062,3.2663936614990234
