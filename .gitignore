@@ -1,0 +1,42 @@
+
+# macOS system files
+.DS_Store
+._*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Original raw dataset
+01_Data/balanced-reviews.zip
+01_Data/balanced-reviews.txt
+
+# Trained model binaries
+07_Models/*.joblib
+
+# Local working folder
+10_GitHub/
