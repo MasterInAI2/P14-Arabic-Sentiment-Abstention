@@ -189,19 +189,21 @@ The following saved annotation files are required for reproducing the annotation
 
 These annotations are preserved experimental inputs and are not automatically regenerated.
 
-## 11. Reproducibility
+## 11. ## Reproducibility Verification
 
-The project preserves:
+The project was tested on December 4, 2026, in a fresh Google Colab environment using Python 3.13.18 and a ZIP snapshot downloaded directly from the GitHub repository, without mounting Google Drive.
 
-- Fixed random seed
-- Dataset splits
-- Model settings
-- Environment version information
-- Confidence thresholds
-- Saved predictions
-- Evaluation results
-- Manual annotations
-- Generated figures
+- All nine required Python packages were successfully resolved and installed where necessary.
+- The original dataset archive was supplied separately.
+- All five notebooks executed successfully in sequential order.
+- All dataset row counts matched the original experiment.
+- All four trained model and vectorizer artifacts were regenerated.
+- All 58 result files matched the original saved files byte-for-byte.
+- Of these, 55 files had newer modification timestamps, consistent with regeneration during execution.
+- The remaining three files were preserved manual annotation inputs.
+- No missing or differing result files were detected.
+
+These findings support the computational reproducibility of the project under the tested environment and supplied inputs. Manual annotations were reused rather than independently recreated.
 
 Original model settings and environment information are documented in:
 
