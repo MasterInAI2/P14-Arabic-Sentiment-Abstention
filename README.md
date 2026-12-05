@@ -7,7 +7,7 @@
 - **Program:** MSc in Artificial Intelligence
 - **University:** Al-Baha University
 - **Instructor:** Dr. Mohammed A. Alliheedi
-- **Team Members:** Najla Alzhrani and Rawan Saeed
+- **Team Members:** Najla Mohammed Alzahrani and Rawan Saeed Alzahrani
 
 ## 1. Project Overview
 
@@ -42,10 +42,16 @@ The repository documentation describes a balanced subset of 93,700 reviews. The 
 | Test | 1,000 |
 | Total | 7,000 |
 
-Dataset source:
-https://github.com/elnagara/HARD-Arabic-Dataset
+### Dataset Source and Version
 
-Dataset redistribution is subject to the applicable source terms.
+- **Dataset:** Hotel Arabic-Reviews Dataset (HARD)
+- **Original source:** https://github.com/elnagara/HARD-Arabic-Dataset
+- **Archive filename:** `balanced-reviews.zip`
+- **SHA-256:** `1939c1ca59ff50bd3887223b153c7fb5c9fd232b405320244c55791bc8b5d448`
+
+The SHA-256 checksum identifies the exact dataset archive used in the experiments and supports reproducibility.
+
+The original HARD dataset is publicly accessible. However, explicit permission for redistribution has not been confirmed. Any redistribution must comply with the applicable dataset terms of use.
 
 ## 4. Experimental Methodology
 
@@ -53,6 +59,13 @@ Dataset redistribution is subject to the applicable source terms.
 
 - Word-level TF-IDF: n-gram range (1, 2)
 - Character-level TF-IDF: char_wb, n-gram range (2, 5)
+  
+The observed vocabulary sizes were:
+
+- Word-level TF-IDF: 99,761 features.
+- Character-level TF-IDF: 111,324 features.
+
+Although the original proposal planned a shared vocabulary cap, no vocabulary cap was applied in the final experiments. Both models used identical classifier settings and fixed data splits, but their feature dimensions differed. Therefore, the comparison evaluates the two text representations under identical classifier settings rather than equal feature dimensions.
 
 ### Classification Model
 
@@ -131,13 +144,20 @@ The findings are descriptive and should not be generalized beyond the evaluated 
     ├── 03_Results/
     ├── 04_Figures/
     ├── 05_Report/
+    │   └── P14_Final_Report.pdf
     ├── 06_Presentation/
+    │   └── P14_Final_Presentation.pptx
     ├── 07_Models/
-    ├── 08_Documents/
-    ├── 09_References/
+    │   ├── model_settings.json
+    │   └── environment_versions.json
     ├── README.md
     ├── requirements.txt
     └── .gitignore
+
+### Final Project Deliverables
+
+- [Final Project Report (PDF)](05_Report/P14_Final_Report.pdf)
+- [Final Presentation (PowerPoint)](06_Presentation/P14_Final_Presentation.pptx)
 
 Data, model files, and other artifacts may be provided separately when redistribution or repository size restrictions apply.
 
@@ -176,6 +196,16 @@ Obtain the required HARD dataset archive from the authorized source and place th
 
 The dataset must match the version used in the original experiments.
 
+To verify the dataset archive, run the following command from the project root in Linux or Google Colab:
+
+    sha256sum 01_Data/balanced-reviews.zip
+
+Expected SHA-256 checksum:
+
+    1939c1ca59ff50bd3887223b153c7fd232b405320244c55791bc8b5d448
+
+If the checksum differs, verify the dataset version before running the experiments.
+
 ### Step 5: Run the notebooks
 
 Open the notebooks using Jupyter Notebook or Google Colab and execute them sequentially, using the project root as the working directory.
@@ -196,7 +226,7 @@ The project was tested on December 4, 2026, in a fresh Google Colab environment 
 
 - All nine required Python packages were successfully resolved and installed where necessary.
 - The original dataset archive was supplied separately.
-- All five notebooks executed successfully in sequential order.
+- The first five notebooks (P14_01 through P14_05) executed successfully in sequential order.
 - All dataset row counts matched the original experiment.
 - All four trained model and vectorizer artifacts were regenerated.
 - All 58 result files matched the original saved files byte-for-byte.
@@ -217,25 +247,24 @@ The original reproducibility verification covered the first five notebooks and 5
 
 ## 12. Limitations
 
-- Confidence does not guarantee prediction correctness.
-- High-confidence errors may remain after abstention.
-- The dataset focuses on Arabic hotel reviews.
+- Confidence does not guarantee prediction correctness, and high-confidence errors may remain after abstention.
+- The findings are limited to Arabic hotel reviews and the selected experimental sample.
+- The two TF-IDF representations have different feature dimensions.
 - The negation detector does not explicitly resolve negation scope.
-- Manual error categories are based on a selected sample.
-- Independent double annotation was not performed.
+- Manual error analysis is based on a selected sample without independent double annotation.
 - Model comparisons at different achieved coverages require careful interpretation.
 
 ## 13. AI Assistance and Code Attribution
 
-Generative AI tools were used as supporting resources throughout the project to assist the team with conceptual understanding, experimental planning, code development, debugging, documentation, and presentation preparation.
+All stages of the project were actively carried out by the team members, including data preparation, experimental design, code development, implementation, model training, evaluation, error analysis, reproducibility verification, and interpretation of results.
 
-The project team actively participated in all stages of the project, including data preparation, experimental design, implementation, model training, evaluation, error analysis, interpretation of results, and validation of the experimental findings. Generative AI served as a supplementary resource to support learning, problem-solving, and technical development rather than replacing the team's active involvement and scientific judgment.
+ChatGPT (OpenAI) and Claude (Anthropic) were used as supplementary tools to support learning, conceptual understanding, experimental planning, code development, debugging, documentation, and presentation preparation.
 
-All experiments were executed on the actual dataset, and the resulting predictions, evaluation metrics, and experimental outputs were systematically saved. Computational reproducibility was successfully verified in a fresh Google Colab environment, supporting the transparency and credibility of the experimental findings.
+The team actively developed, reviewed, executed, and validated the project code. All experiments were conducted on the actual dataset, and all reported results were obtained from logged experimental outputs. AI-assisted linguistic annotations were manually reviewed by the team.
 
-AI-assisted linguistic annotations were reviewed by the project team.
+Generative AI served as a supporting resource rather than a substitute for the team's practical work, scientific reasoning, decision-making, or experimental responsibilities.
 
-The project team takes full responsibility for the methodology, implementation, experimental results, scientific interpretations, and final submitted materials.
+The team takes full responsibility for the methodology, code, experimental results, scientific interpretations, and final submitted materials.
 
 External datasets, software libraries, and research publications are acknowledged through appropriate references.
 
@@ -262,7 +291,7 @@ Word TF-IDF demonstrated lower training and inference times, while Character TF-
 
 The computational evaluation notebook was successfully rerun in Google Colab. Classification accuracy, vocabulary sizes, and serialized artifact sizes matched the original experiment.
 
-Execution times and memory measurements are environment-dependent. Inference measurements exclude the abstention decision, and memory measurements represent sampled process-level RSS rather than isolated model-specific memory consumption.
+Execution times and memory measurements are environment-dependent. Inference measurements include TF-IDF transformation and probability prediction but exclude raw text preprocessing and the abstention decision. Memory measurements represent sampled process-level RSS rather than isolated model-specific memory consumption.
 
 ### Computational Evaluation Files
 
@@ -293,6 +322,12 @@ The original benchmark results are preserved in the repository. Subsequent execu
 
 6. Scikit-learn Documentation.
    https://scikit-learn.org/stable/
+
+7. Efron, B., & Tibshirani, R. J. (1993). An Introduction to the Bootstrap.
+   https://doi.org/10.1201/9780429246593
+
+8. Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825–2830.
+   https://jmlr.org/papers/v12/pedregosa11a.html
 
 ## 16. Acknowledgments
 
