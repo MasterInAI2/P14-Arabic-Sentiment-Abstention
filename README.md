@@ -51,7 +51,17 @@ The repository documentation describes a balanced subset of 93,700 reviews. The 
 
 The SHA-256 checksum identifies the exact dataset archive used in the experiments and supports reproducibility.
 
-The original HARD dataset is publicly accessible. However, explicit permission for redistribution has not been confirmed. Any redistribution must comply with the applicable dataset terms of use.
+### Dataset Redistribution Permission
+
+The original HARD dataset is publicly accessible and properly cited.
+
+On December 6, 2026, written permission was obtained from Prof. Ashraf Elnagar to publicly redistribute the requested subset of 7,000 reviews, including preprocessed data, training, validation and test splits, and associated experimental result files containing review text, through this GitHub repository for academic and non-commercial purposes.
+
+**Restriction:** The dataset must not be used in commercial products.
+
+This permission applies to the requested project materials and does not constitute a general open-source license for the entire HARD dataset.
+
+**Source:** Written permission received via email from Prof. Ashraf Elnagar on December 6, 2026.
 
 ## 4. Experimental Methodology
 
