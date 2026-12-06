@@ -212,7 +212,7 @@ To verify the dataset archive, run the following command from the project root i
 
 Expected SHA-256 checksum:
 
-    1939c1ca59ff50bd3887223b153c7fd232b405320244c55791bc8b5d448
+    1939c1ca59ff50bd3887223b153c7fb5c9fd232b405320244c55791bc8b5d448
 
 If the checksum differs, verify the dataset version before running the experiments.
 
