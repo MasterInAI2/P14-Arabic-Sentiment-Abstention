@@ -15,6 +15,13 @@ This project investigates confidence-based abstention in Arabic hotel review sen
 
 Two Logistic Regression classifiers using word-level and character-level TF-IDF representations are compared to investigate the trade-off between coverage and selective risk.
 
+### Data Usage Notice
+
+The redistributed HARD dataset subset and associated experimental files containing review text are provided for academic and non-commercial purposes only, under written permission from Prof. Ashraf Elnagar.
+
+**Commercial product use is prohibited.** See Section 3 for further details.
+
+
 ## 2. Research Question
 
 How does the confidence threshold trade off selective risk against coverage, and does character n-gram TF-IDF provide a better trade-off than word-level TF-IDF?
@@ -31,7 +38,9 @@ The project uses the Hotel Arabic-Reviews Dataset (HARD).
 - Neutral reviews are excluded.
 - Random seed: 42
 
-The repository documentation describes a balanced subset of 93,700 reviews. The experimental counts reported in this project refer to the downloaded dataset used in the experiments.
+The original HARD repository describes a balanced subset of 93,700 reviews. However, the downloaded `balanced-reviews.zip` archive used in this project contained 105,698 records before cleaning. After preprocessing, 104,019 records remained, from which a balanced experimental sample of 7,000 reviews was selected.
+
+The experimental sample consists of 3,500 positive and 3,500 negative reviews. Both models were evaluated using the same fixed training, validation, and test splits to ensure a controlled comparison.
 
 ### Dataset Splits
 
@@ -200,7 +209,9 @@ Run the notebooks in the following order:
 
 ### Step 4: Prepare the dataset
 
-Obtain the required HARD dataset archive from the authorized source and place the following file in the data directory:
+The repository includes the prepared balanced sample of 7,000 reviews and the fixed training, validation, and test splits.
+
+The original HARD dataset archive is not included in the repository. To reproduce the complete data preparation pipeline from the original source, obtain the required archive separately from the authorized source and place it in the following location:
 
     01_Data/balanced-reviews.zip
 
@@ -263,6 +274,11 @@ The original reproducibility verification covered the first five notebooks and 5
 - The negation detector does not explicitly resolve negation scope.
 - Manual error analysis is based on a selected sample without independent double annotation.
 - Model comparisons at different achieved coverages require careful interpretation.
+- The task is limited to binary sentiment classification. Neutral reviews are excluded, and the findings may not generalize to neutral or ambiguous sentiment cases.
+- The experiments use a single fixed data split (random seed 42). Variability across alternative data splits was not evaluated.
+- Bootstrap confidence intervals quantify uncertainty conditional on the fixed test predictions and do not capture model retraining variability.
+- Probability calibration was evaluated, but no post-hoc calibration method was applied.
+- Transformer-based models, such as AraBERT, were not evaluated. The findings are limited to the investigated TF-IDF and Logistic Regression configurations.
 
 ## 13. AI Assistance and Code Attribution
 
